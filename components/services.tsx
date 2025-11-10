@@ -1,6 +1,7 @@
 import { Card } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import { Music2, Mic2, Sliders, Lightbulb, ArrowRight } from "lucide-react"
+import Link from "next/link";
 
 const services = [
   {
@@ -80,10 +81,18 @@ export function Services() {
           })}
         </div>
 
-        <div className="text-center">
+        {/* <div className="text-center">
           <Button size="lg" className="bg-primary hover:bg-primary/90 text-lg px-8 py-6 h-auto">
             Consultá por tu Proyecto
           </Button>
+        </div> */}
+
+        <div className="text-center">
+          <Link href="/servicios">
+          <Button size="lg" className="bg-primary hover:bg-primary/90 text-lg px-8 py-6 h-auto">
+            Consultá por tu Proyecto
+          </Button>
+          </Link>
         </div>
       </div>
     </section>

@@ -22,7 +22,8 @@ export function Navigation() {
     { href: "/sobre-mi", label: "Sobre Mí" },
     { href: "/servicios", label: "Servicios" },
     { href: "/portfolio", label: "Portfolio" },
-    { href: "/blog", label: "Blog" },
+    // { href: "/blog", label: "Blog" },
+    { href: "/productores", label: "Blog" },
     { href: "/#contacto", label: "Contacto" },
   ]
 
